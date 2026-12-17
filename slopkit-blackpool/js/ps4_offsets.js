@@ -36,11 +36,11 @@ export const REQUIRED_KEYS = [
    a duplicate GoldHEN, and the extra ~0.85 MB bought nothing.
 
    js/jb.js and js/afterglow.js both take their paths from here. */
-export const GOLDHEN_BIN = "payload.bin";
-export const GOLDHEN_1402_BIN = "payload.bin";
-export const GOLDHEN_1404_BIN = "payload.bin";
-export const HEN_BIN = "payload.bin";
-export const HEN_1404_BIN = "payload.bin";
+export const GOLDHEN_BIN = "goldhen.bin";
+export const GOLDHEN_1402_BIN = "goldhen.bin";
+export const GOLDHEN_1404_BIN = "goldhen.bin";
+export const HEN_BIN = "goldhen.bin";
+export const HEN_1404_BIN = "goldhen.bin";
 
 export const OPTIONAL_KEYS = [
   "k_stubs",
@@ -452,7 +452,7 @@ PS4["13.50"] = {
   k_prison0: 0x1a5c0c0,
   k_rootvnode: 0x2136e90,
   kpatch: "1350.bin",
-  payload: "./payload.bin",
+  payload: "./goldhen.bin",
 };
 
 PS4["13.52"] = Object.assign({}, PS4["13.50"], {
@@ -662,7 +662,7 @@ PS4["13.02"] = Object.assign({}, PS4["13.00"], {
   k_prison0: 0x1a5c0c0,
   k_rootvnode: 0x2136e90,
   kpatch: "1302.bin",
-  payload: "./payload.bin",
+  payload: "./goldhen.bin",
   fw_status:
     "state=663-JB+KPATCH-PROVEN-on-hw-pass=51 shares=13.00 (webkit+libkernel, PRIMITIVE-OK) " +
     "kernel_rvas=MEASURED-from-kernel_1302.elf (16/16 GO) same-kernel-as=13.04 " +
@@ -688,7 +688,7 @@ PS4["13.04"] = Object.assign({}, PS4["13.00"], {
   k_prison0: 0x1a5c0c0,
   k_rootvnode: 0x2136e90,
   kpatch: "1302.bin",
-  payload: "./payload.bin",
+  payload: "./goldhen.bin",
   fw_status:
     "state=663-JB+KPATCH-via-13.02(pass=51) shares=13.00 (webkit+libkernel, PRIMITIVE-OK) " +
     "kernel_rvas=SAME-KERNEL-AS-13.02 (measured from kernel_1302.elf, 16/16 GO) " +
@@ -752,7 +752,7 @@ export function offsetsFor(uaString) {
   if (off && window.selectedPayload) {
       // By checking window.selectedPayload from load.html, 
       // we swap the file path dynamically.
-      off.payload = "payload.bin";
+      off.payload = "goldhen.bin";
   }
 
   return { key, off };
