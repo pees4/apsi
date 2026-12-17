@@ -378,7 +378,7 @@ function makeRpc(worker) {
         let payload = null;
         try {
             if (!H1_SAFE) {
-                const prsp = await fetch("goldhen.bin");
+                const prsp = await fetch("../goldhen.bin");
                 if (prsp.ok) payload = new Uint8Array(await prsp.arrayBuffer());
             }
         } catch (e) {
